@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receba novidades | Museu Interativo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logo" href="index.html" aria-label="Museu Interativo - página inicial">
+            <span class="iconelogo" aria-hidden="true">🏛️</span>
+            <span>
+                <span class="nomemuseu">MUSEU</span>
+                <span class="subtitulologo">INTERATIVO</span>
+                <small class="slogan">Explore • Descubra • Aprenda</small>
+            </span>
+        </a>
+        <nav class="menu" aria-label="Navegação principal">
+            <a href="index.html">INÍCIO</a>
+            <a href="exposicoes.html">EXPOSIÇÕES</a>
+            <a href="atividades.html">ATIVIDADES</a>
+            <a href="sobre.html">SOBRE</a>
+            <a href="ingresso.html">INGRESSOS</a>
+            <a href="cadastro.html" class="ativo" aria-current="page">CADASTRO</a>
+        </nav>
+        <div class="icones" aria-hidden="true">
+            <span>🔍</span>
+            <span>👤</span>
+        </div>
+    </header>
+    <main class="areacadastro">
+        <section class="apresentacao">
+            <span class="chamada">FIQUE POR DENTRO</span>
+            <h1>Novas descobertas direto no seu <span>e-mail!</span></h1>
+            <p>
+                Inscreva-se para receber novidades do Museu Interativo
+                e ficar por dentro de novas exposições, curiosidades
+                e atividades educativas.
+            </p>
+            <ul class="beneficios">
+                <li>
+                    <span class="iconecheck" aria-hidden="true">✓</span>
+                    <span>
+                        <strong>Novas exposições</strong><br>
+                        Saiba quando novos temas chegarem ao museu.
+                    </span>
+                </li>
+                <li>
+                    <span class="iconecheck" aria-hidden="true">✓</span>
+                    <span>
+                        <strong>Curiosidades históricas</strong><br>
+                        Descubra fatos interessantes sobre arte e culturas.
+                    </span>
+                </li>
+                <li>
+                    <span class="iconecheck" aria-hidden="true">✓</span>
+                    <span>
+                        <strong>Jogos e atividades</strong><br>
+                        Receba notícias sobre quizzes e desafios.
+                    </span>
+                </li>
+            </ul>
+            <div class="marcamuseu" aria-hidden="true">🏛️</div>
+        </section>
+        <section class="areaformulario">
+            <h2>Cadastre-se gratuitamente</h2>
+            <p class="subtitulo">
+                Preencha os campos abaixo para demonstrar interesse
+                em receber nossas novidades.
+            </p>
+            <form class="formulario" id="formulariocadastro">
+                <div class="campo">
+                    <label for="nome">Seu nome</label>
+                    <input id="nome" name="nome" type="text" placeholder="Como podemos chamar você?" autocomplete="name" required>
+                </div>
+                <div class="campo">
+                    <label for="email">Seu e-mail</label>
+                    <input id="email" name="email" type="email" placeholder="voce@exemplo.com" autocomplete="email" required>
+                </div>
+                <fieldset class="interesses">
+                    <legend>O que você gostaria de receber?</legend>
+                    <div class="opcoes">
+                        <label class="opcao">
+                            <input type="checkbox" name="interesses" value="exposicoes">
+                            Novas exposições
+                        </label>
+                        <label class="opcao">
+                            <input type="checkbox" name="interesses" value="historia">
+                            História e curiosidades
+                        </label>
+                        <label class="opcao">
+                            <input type="checkbox" name="interesses" value="artecultura">
+                            Arte e culturas
+                        </label>
+                        <label class="opcao">
+                            <input type="checkbox" name="interesses" value="jogos">
+                            Jogos e atividades
+                        </label>
+                    </div>
+                </fieldset>
+                <label class="caixaselecao">
+                    <input type="checkbox" id="consentimento" required>
+                    <span>
+                        Concordo em receber novidades do Museu Interativo
+                        por e-mail. Posso cancelar a inscrição quando quiser.
+                    </span>
+                </label>
+                <button type="submit" class="botaoenviar">QUERO RECEBER NOVIDADES →</button>
+                <p class="privacidade">
+                    Seus dados serão usados apenas para enviar
+                    as novidades escolhidas.
+                </p>
+                <div class="mensagem" id="mensagemcadastro" role="status" aria-live="polite"></div>
+            </form>
+        </section>
+    </main>
+    <footer class="rodape" id="contato">
+        <div class="rodapelogo">
+            <span class="iconerodape" aria-hidden="true">🏛️</span>
+            <h2>MUSEU<br><span>INTERATIVO</span></h2>
+            <p>
+                Um espaço digital para explorar,
+                aprender e se encantar com o
+                melhor da história, arte e cultura.
+            </p>
+            <div class="redessociais">
+                <span>Instagram</span>
+                <span>YouTube</span>
+                <span>TikTok</span>
+            </div>
+        </div>
+        <div class="rodapecoluna">
+            <h3>NAVEGAÇÃO</h3>
+            <a href="index.html">Início</a>
+            <a href="exposicoes.html">Exposições</a>
+            <a href="index.html#explorar">Explorar</a>
+            <a href="atividades.html">Atividades</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="#contato">Contato</a>
+        </div>
+        <div class="rodapecoluna">
+            <h3>AJUDA</h3>
+            <a href="#">Perguntas Frequentes</a>
+            <a href="sobre.html#comofunciona">Como funciona</a>
+            <a href="sobre.html#acessibilidade">Acessibilidade</a>
+            <a href="#">Política de Privacidade</a>
+            <a href="#">Termos de Uso</a>
+        </div>
+        <div class="rodapenovidades">
+            <h3>RECEBA NOVIDADES!</h3>
+            <p>
+                Cadastre-se para receber conteúdos
+                exclusivos e novidades do museu.
+            </p>
+            <a class="botaorodape" href="cadastro.html">FAZER CADASTRO</a>
+            <a class="botaorodape botaorodapeclaro" href="ingresso.html">COMPRAR INGRESSO</a>
+        </div>
+    </footer>
+    <div class="direitos">
+        © 2026 Museu Interativo. Todos os direitos reservados.<br>
+        Produzido por Mayara de Almeida, Maysa de Almeida e Isabelly Pontes<br>
+        Info 2A
+    </div>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingressos | Museu Interativo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logo" href="index.html" aria-label="Museu Interativo - página inicial">
+            <span class="iconelogo" aria-hidden="true">🏛️</span>
+            <span>
+                <span class="nomemuseu">MUSEU</span>
+                <span class="subtitulologo">INTERATIVO</span>
+                <small class="slogan">Explore • Descubra • Aprenda</small>
+            </span>
+        </a>
+        <nav class="menu" aria-label="Navegação principal">
+            <a href="index.html">INÍCIO</a>
+            <a href="exposicoes.html">EXPOSIÇÕES</a>
+            <a href="atividades.html">ATIVIDADES</a>
+            <a href="sobre.html">SOBRE</a>
+            <a href="ingresso.html" class="ativo" aria-current="page">INGRESSOS</a>
+            <a href="cadastro.html">CADASTRO</a>
+        </nav>
+        <div class="icones" aria-hidden="true">
+            <span>🔍</span>
+            <span>👤</span>
+        </div>
+    </header>
+    <section class="destaqueingresso">
+        <div>
+            <div class="chamadaingresso">Garanta sua experiência</div>
+            <h1 class="tituloingresso">INGRESSOS</h1>
+            <p>Escolha o tipo de ingresso, selecione a data da sua visita e prepare-se para uma jornada inesquecível!</p>
+        </div>
+        <div class="arteingresso" aria-hidden="true">🏛️</div>
+    </section>
+    <main class="areaingresso">
+        <section class="painel">
+            <h2 class="tituloetapa">
+                <span class="numeroetapa">1</span> ESCOLHA SEU INGRESSO
+            </h2>
+            <p class="instrucao">Selecione a quantidade de ingressos que deseja.</p>
+            <div class="gradeingressos">
+                <article class="ingresso ingressoindividual">
+                    <div class="iconeingresso" aria-hidden="true">♙</div>
+                    <h3>INGRESSO INDIVIDUAL</h3>
+                    <p>Acesso ao museu e a todas as exposições.</p>
+                    <div class="preco">R$ 20,00</div>
+                    <div class="quantidade">
+                        <button type="button" class="botaoquantidade" data-tipo="individual" data-mudanca="-1" aria-label="Diminuir ingresso individual">−</button>
+                        <output id="quantidadeindividual">0</output>
+                        <button type="button" class="botaoquantidade" data-tipo="individual" data-mudanca="1" aria-label="Aumentar ingresso individual">+</button>
+                    </div>
+                </article>
+                <article class="ingresso ingressofamilia">
+                    <div class="iconeingresso" aria-hidden="true">♧</div>
+                    <h3>INGRESSO FAMÍLIA</h3>
+                    <p>Válido para até 4 pessoas.</p>
+                    <div class="preco">R$ 60,00</div>
+                    <div class="quantidade">
+                        <button type="button" class="botaoquantidade" data-tipo="familia" data-mudanca="-1" aria-label="Diminuir ingresso família">−</button>
+                        <output id="quantidadefamilia">0</output>
+                        <button type="button" class="botaoquantidade" data-tipo="familia" data-mudanca="1" aria-label="Aumentar ingresso família">+</button>
+                    </div>
+                </article>
+                <article class="ingresso ingressoestudante">
+                    <div class="iconeingresso" aria-hidden="true">🎓</div>
+                    <h3>INGRESSO ESTUDANTE</h3>
+                    <p>Mediante apresentação da carteirinha.</p>
+                    <div class="preco">R$ 10,00</div>
+                    <div class="quantidade">
+                        <button type="button" class="botaoquantidade" data-tipo="estudante" data-mudanca="-1" aria-label="Diminuir ingresso estudante">−</button>
+                        <output id="quantidadeestudante">0</output>
+                        <button type="button" class="botaoquantidade" data-tipo="estudante" data-mudanca="1" aria-label="Aumentar ingresso estudante">+</button>
+                    </div>
+                </article>
+            </div>
+            <div class="etapa">
+                <h2 class="tituloetapa">
+                    <span class="numeroetapa">2</span> ESCOLHA A DATA DA VISITA
+                </h2>
+                <div class="campo campodata">
+                    <label for="datavisita">Data da visita</label>
+                    <input id="datavisita" type="date" required>
+                </div>
+            </div>
+            <div class="etapa">
+                <h2 class="tituloetapa">
+                    <span class="numeroetapa">3</span> SEUS DADOS
+                </h2>
+                <div class="linhacampos">
+                    <div class="campo">
+                        <label for="nomevisitante">Nome completo</label>
+                        <input id="nomevisitante" type="text" placeholder="Digite seu nome" autocomplete="name" required>
+                    </div>
+                    <div class="campo">
+                        <label for="emailvisitante">E-mail</label>
+                        <input id="emailvisitante" type="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+                    </div>
+                </div>
+                <label class="caixaselecao">
+                    <input id="novidades" type="checkbox">
+                    <span>Quero receber novidades, promoções e informações sobre o museu por e-mail.</span>
+                </label>
+            </div>
+            <div class="etapa">
+                <h2 class="tituloetapa">
+                    <span class="numeroetapa">4</span> PAGAMENTO
+                </h2>
+                <p class="avisopagamento">
+                    Confira seu pedido antes de continuar. Esta é uma demonstração escolar e não processa pagamentos reais.
+                </p>
+                <button type="button" class="botaofinalizar" id="botaofinalizar">FINALIZAR PEDIDO ›</button>
+                <div class="mensagem" id="mensagempedido" role="status" aria-live="polite"></div>
+                <div class="seguranca">🔒 Seus dados são usados apenas para esta demonstração.</div>
+            </div>
+        </section>
+        <aside class="painel resumo">
+            <div class="toporesumo">
+                <span aria-hidden="true">🎟️</span>
+                <h2>RESUMO DO PEDIDO</h2>
+            </div>
+            <div class="linharesumo">
+                <div>
+                    Ingresso individual
+                    <small id="detalheindividual">0 ingressos</small>
+                </div>
+                <strong id="valorindividual">R$ 0,00</strong>
+            </div>
+            <div class="linharesumo">
+                <div>
+                    Ingresso família
+                    <small id="detalhefamilia">0 ingressos</small>
+                </div>
+                <strong id="valorfamilia">R$ 0,00</strong>
+            </div>
+            <div class="linharesumo">
+                <div>
+                    Ingresso estudante
+                    <small id="detalheestudante">0 ingressos</small>
+                </div>
+                <strong id="valorestudante">R$ 0,00</strong>
+            </div>
+            <div class="infovisita">
+                📅 <strong>Data da visita:</strong>
+                <span id="resumodata">Não selecionada</span><br>
+                ♙ <strong>Visitante:</strong>
+                <span id="resumonome">Não informado</span><br>
+                ✉️ <strong>E-mail:</strong>
+                <span id="resumoemail">Não informado</span>
+            </div>
+            <div class="totalpedido">
+                💰 <b>TOTAL DO PEDIDO</b>
+                <strong id="valortotal">R$ 0,00</strong>
+            </div>
+            <div class="aviso">
+                ℹ️ Os valores são demonstrativos. Para vender ingressos de verdade, é necessário integrar o site a um sistema de pagamento.
+            </div>
+        </aside>
+    </main>
+    <footer class="rodape" id="contato">
+        <div class="rodapelogo">
+            <span class="iconerodape" aria-hidden="true">🏛️</span>
+            <h2>MUSEU<br><span>INTERATIVO</span></h2>
+            <p>
+                Um espaço digital para explorar,
+                aprender e se encantar com o
+                melhor da história, arte e cultura.
+            </p>
+            <div class="redessociais">
+                <span>Instagram</span>
+                <span>YouTube</span>
+                <span>TikTok</span>
+            </div>
+        </div>
+        <div class="rodapecoluna">
+            <h3>NAVEGAÇÃO</h3>
+            <a href="index.html">Início</a>
+            <a href="exposicoes.html">Exposições</a>
+            <a href="index.html#explorar">Explorar</a>
+            <a href="atividades.html">Atividades</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="#contato">Contato</a>
+        </div>
+        <div class="rodapecoluna">
+            <h3>AJUDA</h3>
+            <a href="#">Perguntas Frequentes</a>
+            <a href="sobre.html#comofunciona">Como funciona</a>
+            <a href="sobre.html#acessibilidade">Acessibilidade</a>
+            <a href="#">Política de Privacidade</a>
+            <a href="#">Termos de Uso</a>
+        </div>
+        <div class="rodapenovidades">
+            <h3>RECEBA NOVIDADES!</h3>
+            <p>
+                Cadastre-se para receber conteúdos
+                exclusivos e novidades do museu.
+            </p>
+            <a class="botaorodape" href="cadastro.html">FAZER CADASTRO</a>
+            <a class="botaorodape botaorodapeclaro" href="ingresso.html">COMPRAR INGRESSO</a>
+        </div>
+    </footer>
+    <div class="direitos">
+        © 2026 Museu Interativo. Todos os direitos reservados.<br>
+        Produzido por Mayara de Almeida, Maysa de Almeida e Isabelly Pontes<br>
+        Info 2A
+    </div>
+</body>
+</html>

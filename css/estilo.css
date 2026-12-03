@@ -1,0 +1,1461 @@
+:root {
+    --azul: #004b56;
+    --azulescuro: #003b44;
+    --dourado: #d9a525;
+    --terracota: #c65325;
+    --agua: #3fa7a3;
+    --bege: #f7ebd7;
+    --begeclaro: #fff8ed;
+    --texto: #263f43;
+    --textosuave: #5b6c6f;
+    --borda: #e3cfaa;
+    --fontetitulo: 'Cinzel', Georgia, serif;
+    --fontetexto: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: var(--fontetexto);
+    background: var(--bege);
+    color: var(--texto);
+    line-height: 1.5;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+.cabecalho {
+    background: var(--azul);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 3%;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.iconelogo {
+    font-size: 46px;
+    line-height: 1;
+}
+.nomemuseu {
+    display: block;
+    font-family: var(--fontetitulo);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.subtitulologo {
+    display: block;
+    font-family: var(--fontetitulo);
+    font-size: 20px;
+    color: var(--agua);
+    letter-spacing: 3px;
+}
+
+.slogan {
+    display: block;
+    color: var(--dourado);
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 26px;
+}
+
+.menu a {
+    font-size: 13px;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: var(--dourado);
+}
+
+.icones {
+    display: flex;
+    gap: 15px;
+    font-size: 23px;
+}
+
+.destaque {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 35px 5% 20px;
+}
+
+.textodestaque {
+    width: 48%;
+}
+
+.boasvindas {
+    display: inline-block;
+    background: var(--terracota);
+    color: white;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.titulodestaque {
+    margin: 15px 0;
+    font-family: var(--fontetitulo);
+    font-size: 52px;
+    line-height: 1.05;
+    color: var(--azul);
+}
+
+.titulodestaque strong {
+    color: var(--dourado);
+}
+
+.descricaodestaque {
+    max-width: 500px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.botaoprincipal {
+    background: var(--azul);
+    color: white;
+}
+
+.botaoprincipal:hover {
+    background: var(--agua);
+}
+
+.botaosecundario {
+    border: 1px solid var(--azul);
+    color: var(--azul);
+}
+
+.botaosecundario:hover {
+    background: var(--azul);
+    color: white;
+}
+
+.imagemdestaque {
+    width: 50%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.imagemdestaque img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.categorias {
+    margin: 0 3%;
+    padding: 20px;
+    border: 1px solid #dfc99f;
+    border-radius: 22px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    background: var(--begeclaro);
+}
+
+.categoria {
+    text-align: center;
+    padding: 10px;
+    border-right: 1px solid #dfc99f;
+}
+
+.categoria:last-child {
+    border-right: none;
+}
+
+.circulo {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.corterracota {
+    background: var(--terracota);
+}
+
+.cordourado {
+    background: var(--dourado);
+}
+
+.corazul {
+    background: var(--azul);
+}
+
+.coragua {
+    background: var(--agua);
+}
+
+.categoria h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: var(--azul);
+}
+
+.categoria p {
+    font-size: 12px;
+    color: #333;
+}
+
+.secao {
+    padding: 45px 5%;
+}
+
+.titulosecao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.titulosecao h2 {
+    font-family: var(--fontetitulo);
+    font-size: 27px;
+    color: var(--azul);
+}
+
+.botaovertodas {
+    border: 1px solid var(--azul);
+    color: var(--azul);
+    padding: 9px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background 0.3s, color 0.3s;
+}
+
+.botaovertodas:hover {
+    background: var(--azul);
+    color: white;
+}
+
+.gradeexposicoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cartaoexposicao {
+    background: var(--begeclaro);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid var(--borda);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cartaoexposicao:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #00000020;
+}
+
+.cartaoexposicao img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.conteudocartao {
+    padding: 20px;
+}
+
+.conteudocartao h3 {
+    color: var(--azul);
+    font-family: var(--fontetitulo);
+    margin-bottom: 10px;
+}
+
+.conteudocartao p {
+    color: #333;
+    font-size: 14px;
+    min-height: 45px;
+}
+
+.botaoexplorar,
+.botaoatividade {
+    border: none;
+    background: var(--terracota);
+    color: white;
+    padding: 10px 35px;
+    border-radius: 20px;
+    font-weight: 700;
+    margin-top: 15px;
+    transition: opacity 0.3s;
+}
+
+.botaoexplorar:hover,
+.botaoatividade:hover {
+    opacity: 0.8;
+}
+
+.botaodourado {
+    background: var(--dourado);
+}
+
+.botaoagua {
+    background: var(--agua);
+}
+
+.gradeatividades {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.cartaoatividade {
+    background: var(--begeclaro);
+    text-align: center;
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.cartaoatividade:hover {
+    transform: translateY(-5px);
+}
+
+.iconeatividade {
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+}
+
+.fundoquiz {
+    background: #9bd0cc;
+}
+
+.fundorealidade {
+    background: #f0c85c;
+}
+
+.fundotesouro {
+    background: #e58b68;
+}
+
+.fundoranking {
+    background: #65b9b5;
+}
+
+.cartaoatividade h3 {
+    margin-top: 15px;
+    color: #00717a;
+}
+
+.cartaoatividade p {
+    padding: 10px 20px 0;
+    color: #333;
+    font-size: 14px;
+}
+
+.atividadebloqueada .iconeatividade {
+    filter: grayscale(1);
+    opacity: 0.55;
+}
+
+.atividadebloqueada:hover {
+    transform: none;
+}
+
+.botaoatividade:disabled {
+    background: #9aa7a8;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.destaquesobre {
+    min-height: 390px;
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: center;
+    background: radial-gradient(circle at 80% 35%, rgba(63, 167, 163, 0.18), transparent 28%), var(--begeclaro);
+    border-bottom: 1px solid #e6d3b2;
+}
+
+.chamada {
+    display: inline-block;
+    color: var(--terracota);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.titulosobre {
+    font-family: var(--fontetitulo);
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.25;
+    color: var(--azul);
+    margin-bottom: 18px;
+}
+
+.titulosobre span {
+    color: var(--dourado);
+}
+
+.destaquesobre p {
+    max-width: 650px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.artemuseu {
+    min-height: 245px;
+    border-radius: 48% 48% 18px 18px;
+    background: var(--azul);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--bege);
+    padding: 28px;
+    text-align: center;
+    border: 7px solid #e6c778;
+    outline: 1px solid var(--azul);
+}
+
+.templo {
+    font-size: 84px;
+    line-height: 1.2;
+}
+
+.artemuseu strong {
+    font-family: var(--fontetitulo);
+    font-size: 20px;
+    color: var(--dourado);
+}
+
+.artemuseu small {
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
+.conteiner {
+    width: min(1100px, 90%);
+    margin: auto;
+}
+
+.secaoconteudo {
+    padding: 64px 0;
+}
+
+.introducaosecao {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 34px;
+}
+
+.introducaosecao h2 {
+    font-family: var(--fontetitulo);
+    font-size: clamp(26px, 3vw, 36px);
+    line-height: 1.25;
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.introducaosecao p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.grademissao,
+.gradepassos,
+.gradeequipe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cartaoinfo {
+    background: var(--begeclaro);
+    border: 1px solid #e4d1af;
+    border-radius: 16px;
+    padding: 26px;
+    box-shadow: 0 8px 22px rgba(0, 55, 64, 0.05);
+}
+
+.simbolo {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.cartaoinfo h3 {
+    font-family: var(--fontetitulo);
+    font-size: 19px;
+    color: var(--azul);
+    margin-bottom: 10px;
+}
+
+.cartaoinfo p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.comofunciona {
+    background: var(--azul);
+    color: white;
+}
+
+.comofunciona .introducaosecao h2 {
+    color: white;
+}
+
+.comofunciona .introducaosecao p {
+    color: #e4eeee;
+}
+
+.passo {
+    padding: 24px;
+    border-left: 3px solid var(--dourado);
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 0 12px 12px 0;
+}
+
+.numeropasso {
+    color: var(--dourado);
+    font-family: var(--fontetitulo);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.passo h3 {
+    font-family: var(--fontetitulo);
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.passo p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #e8eeee;
+}
+
+.acessibilidade {
+    display: grid;
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 35px;
+    align-items: center;
+    background: #e9d9bd;
+    border-radius: 20px;
+    padding: 34px;
+}
+
+.iconeacessibilidade {
+    text-align: center;
+    font-size: 80px;
+}
+
+.acessibilidade h2 {
+    font-family: var(--fontetitulo);
+    font-size: 28px;
+    line-height: 1.25;
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.acessibilidade p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.integrante {
+    text-align: center;
+    background: var(--begeclaro);
+    border: 1px solid #e4d1af;
+    border-radius: 16px;
+    padding: 28px 16px;
+}
+
+.iconeintegrante {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 15px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--agua);
+    color: white;
+    font-size: 32px;
+}
+
+.integrante h3 {
+    font-size: 16px;
+    color: var(--azul);
+    margin-bottom: 5px;
+}
+
+.integrante p {
+    color: #637174;
+    font-size: 13px;
+}
+
+.chamadafinal {
+    text-align: center;
+    padding: 48px 20px;
+    background: var(--terracota);
+    color: white;
+}
+
+.chamadafinal h2 {
+    font-family: var(--fontetitulo);
+    font-size: clamp(24px, 3vw, 34px);
+    margin-bottom: 12px;
+}
+
+.chamadafinal p {
+    max-width: 650px;
+    margin: 0 auto 22px;
+}
+
+.botaochamada {
+    display: inline-block;
+    border-radius: 28px;
+    padding: 12px 24px;
+    background: var(--dourado);
+    color: var(--azulescuro);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.botaochamada:hover {
+    filter: brightness(1.08);
+}
+
+.areacadastro {
+    width: min(1080px, 91%);
+    margin: 48px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #fff9ef;
+    border: 1px solid #e6d3b2;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 18px 45px rgba(0, 56, 64, 0.1);
+}
+
+.apresentacao {
+    padding: clamp(30px, 5vw, 58px);
+    color: white;
+    background: radial-gradient(circle at 85% 15%, rgba(217, 165, 37, 0.25), transparent 25%), var(--azul);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.apresentacao .chamada {
+    color: var(--dourado);
+    margin-bottom: 0;
+}
+
+.apresentacao h1 {
+    font-family: var(--fontetitulo);
+    font-size: clamp(31px, 4vw, 46px);
+    line-height: 1.2;
+    margin: 16px 0;
+}
+
+.apresentacao h1 span {
+    color: var(--dourado);
+}
+
+.apresentacao > p {
+    color: #e8eeee;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.beneficios {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.beneficios li {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    font-size: 13px;
+}
+
+.iconecheck {
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: var(--agua);
+    color: white;
+    font-weight: 700;
+}
+
+.marcamuseu {
+    margin-top: 34px;
+    color: var(--dourado);
+    font-size: 50px;
+    opacity: 0.9;
+}
+
+.areaformulario {
+    padding: clamp(28px, 4vw, 48px);
+}
+
+.areaformulario h2 {
+    color: var(--azul);
+    font-family: var(--fontetitulo);
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.subtitulo {
+    color: #617174;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.formulario {
+    display: grid;
+    gap: 16px;
+}
+
+.campo {
+    display: grid;
+    gap: 6px;
+}
+
+.campo label,
+.interesses legend {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--azulescuro);
+}
+
+.campo input {
+    width: 100%;
+    border: 1px solid #d8c6a7;
+    border-radius: 9px;
+    padding: 13px 14px;
+    background: white;
+    color: var(--texto);
+    font-family: var(--fontetexto);
+    font-size: 14px;
+    outline: none;
+}
+
+.campo input:focus {
+    border-color: var(--agua);
+    box-shadow: 0 0 0 3px rgba(63, 167, 163, 0.15);
+}
+
+.interesses {
+    border: 0;
+}
+
+.interesses legend {
+    margin-bottom: 10px;
+}
+
+.opcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.opcao {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 10px;
+    background: #f8efdf;
+    border: 1px solid #e6d3b2;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    accent-color: var(--azul);
+}
+
+.caixaselecao {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    color: var(--textosuave);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.caixaselecao input {
+    margin-top: 3px;
+}
+
+.botaoenviar,
+.botaofinalizar {
+    border: 0;
+    border-radius: 30px;
+    padding: 15px 20px;
+    background: var(--terracota);
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: transform 0.15s, filter 0.15s;
+}
+
+.botaoenviar:hover,
+.botaofinalizar:hover {
+    filter: brightness(1.07);
+    transform: translateY(-1px);
+}
+
+.botaofinalizar {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.privacidade {
+    color: #687779;
+    font-size: 11px;
+    text-align: center;
+}
+
+.mensagem {
+    display: none;
+    margin-top: 12px;
+    padding: 13px;
+    border-radius: 9px;
+    background: #e1f3e9;
+    color: #20543b;
+    font-size: 13px;
+}
+
+.mensagem.visivel {
+    display: block;
+}
+
+.mensagem.mensagemerro {
+    background: #fbe3da;
+    color: #8a2e12;
+}
+
+.destaqueingresso {
+    min-height: 245px;
+    padding: 46px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    background:
+        linear-gradient(105deg, rgba(247, 235, 215, 0.98) 0%, rgba(247, 235, 215, 0.92) 52%, rgba(0, 75, 86, 0.12) 100%),
+        radial-gradient(circle at 88% 35%, var(--agua) 0 13%, var(--azul) 13% 29%, transparent 29%);
+    border-bottom: 5px solid var(--dourado);
+}
+
+.chamadaingresso {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--azul);
+}
+
+.tituloingresso {
+    font-family: var(--fontetitulo);
+    font-size: clamp(36px, 6vw, 66px);
+    margin: 8px 0;
+    color: var(--azul);
+    line-height: 1.05;
+}
+
+.destaqueingresso p {
+    max-width: 500px;
+    line-height: 1.7;
+}
+
+.arteingresso {
+    font-size: clamp(70px, 12vw, 125px);
+    filter: drop-shadow(0 8px 5px #004b5630);
+}
+
+.areaingresso {
+    max-width: 1250px;
+    margin: 28px auto;
+    padding: 0 20px 35px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr);
+    gap: 20px;
+}
+
+.painel {
+    background: #fffaf1;
+    border: 1px solid #dfd2ba;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 5px 18px #004b560b;
+}
+
+.tituloetapa {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    font-family: var(--fontetitulo);
+    font-size: 19px;
+    color: var(--azul);
+}
+
+.numeroetapa {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--azul);
+    color: white;
+    font-size: 23px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.instrucao {
+    margin: 0 0 18px 55px;
+    font-size: 13px;
+    color: #4f6968;
+}
+
+.gradeingressos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.ingresso {
+    border: 1px solid #dfd2ba;
+    border-radius: 12px;
+    padding: 17px 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ingressofamilia {
+    border-color: var(--terracota);
+}
+
+.ingressoestudante {
+    border-color: var(--dourado);
+}
+
+.iconeingresso {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--azul);
+    color: white;
+    font-size: 23px;
+}
+
+.ingressofamilia .iconeingresso {
+    background: var(--terracota);
+}
+
+.ingressoestudante .iconeingresso {
+    background: var(--dourado);
+}
+
+.ingresso h3 {
+    font-family: var(--fontetitulo);
+    font-size: 14px;
+    color: var(--azul);
+    margin: 12px 0 6px;
+}
+
+.ingresso p {
+    font-size: 12px;
+    min-height: 36px;
+    margin-bottom: 8px;
+}
+
+.preco {
+    font-family: var(--fontetitulo);
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.quantidade {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.botaoquantidade {
+    border: 0;
+    border-radius: 7px;
+    background: var(--azul);
+    color: white;
+    width: 31px;
+    height: 31px;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.ingressofamilia .botaoquantidade {
+    background: var(--terracota);
+}
+
+.ingressoestudante .botaoquantidade {
+    background: var(--dourado);
+    color: #173f43;
+}
+
+.quantidade output {
+    min-width: 16px;
+    font-weight: 700;
+}
+
+.etapa {
+    margin-top: 24px;
+    padding-top: 19px;
+    border-top: 1px solid #e9ddc8;
+}
+
+.linhacampos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.areaingresso .campo {
+    margin-top: 12px;
+}
+
+.areaingresso .caixaselecao {
+    margin-top: 14px;
+}
+
+.campodata {
+    max-width: 360px;
+}
+
+.avisopagamento {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.seguranca {
+    font-size: 11px;
+    text-align: center;
+    margin-top: 10px;
+    color: #58716d;
+}
+
+.resumo {
+    position: sticky;
+    top: 15px;
+    height: max-content;
+}
+
+.toporesumo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--azul);
+    color: white;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.toporesumo span {
+    font-size: 27px;
+}
+
+.toporesumo h2 {
+    font-family: var(--fontetitulo);
+    font-size: 18px;
+}
+
+.linharesumo {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid #e8dcc7;
+    font-size: 13px;
+}
+
+.linharesumo small {
+    display: block;
+    color: #657c78;
+    margin-top: 5px;
+}
+
+.infovisita {
+    padding: 12px 0;
+    border-bottom: 1px solid #e8dcc7;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.totalpedido {
+    margin-top: 12px;
+    padding: 17px;
+    border-radius: 12px;
+    background: #f2dfb8;
+}
+
+.totalpedido strong {
+    display: block;
+    font-family: var(--fontetitulo);
+    font-size: 25px;
+    color: var(--azul);
+    margin-top: 4px;
+}
+
+.aviso {
+    background: #dcece5;
+    border-radius: 10px;
+    padding: 13px;
+    margin-top: 14px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.rodape {
+    background: var(--azul);
+    color: white;
+    padding: 45px 6%;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+.iconerodape {
+    font-size: 36px;
+}
+
+.rodapelogo h2 {
+    font-family: var(--fontetitulo);
+    font-size: 25px;
+    line-height: 1.2;
+    margin-top: 6px;
+}
+
+.rodapelogo h2 span {
+    color: var(--agua);
+}
+
+.rodapelogo p {
+    margin-top: 15px;
+    line-height: 1.6;
+    font-size: 14px;
+    color: #eee;
+}
+
+.redessociais {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.rodape h3 {
+    color: var(--dourado);
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.rodapecoluna a {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.rodapecoluna a:hover {
+    color: var(--dourado);
+}
+
+.rodapenovidades p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.botaorodape {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    border: 1px solid var(--dourado);
+    background: var(--dourado);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.3s, color 0.3s;
+}
+
+.botaorodape:hover {
+    background: transparent;
+    color: var(--dourado);
+}
+
+.botaorodapeclaro {
+    background: transparent;
+    color: var(--dourado);
+}
+
+.botaorodapeclaro:hover {
+    background: var(--dourado);
+    color: white;
+}
+
+.direitos {
+    background: var(--azulescuro);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .destaque {
+        flex-direction: column;
+    }
+
+    .textodestaque,
+    .imagemdestaque {
+        width: 100%;
+    }
+
+    .categorias {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .categoria:nth-child(3) {
+        border-right: none;
+    }
+
+    .gradeexposicoes,
+    .gradeatividades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .destaquesobre {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+    }
+
+    .artemuseu {
+        min-height: 200px;
+    }
+
+    .grademissao,
+    .gradepassos,
+    .gradeequipe {
+        grid-template-columns: 1fr;
+    }
+
+    .acessibilidade {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .areacadastro {
+        grid-template-columns: 1fr;
+    }
+
+    .areaingresso {
+        grid-template-columns: 1fr;
+    }
+
+    .resumo {
+        position: static;
+    }
+
+    .destaqueingresso {
+        padding: 35px 6%;
+    }
+
+    .rodape {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cabecalho {
+        justify-content: center;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .icones {
+        display: none;
+    }
+
+    .titulodestaque {
+        font-size: 40px;
+    }
+
+    .imagemdestaque {
+        height: 260px;
+    }
+
+    .categorias {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categoria,
+    .categoria:nth-child(3) {
+        border-right: none;
+        border-bottom: 1px solid #dfc99f;
+    }
+
+    .categoria:nth-last-child(-n + 2) {
+        border-bottom: none;
+    }
+
+    .gradeexposicoes,
+    .gradeatividades {
+        grid-template-columns: 1fr;
+    }
+
+    .opcoes {
+        grid-template-columns: 1fr;
+    }
+
+    .arteingresso {
+        display: none;
+    }
+
+    .painel {
+        padding: 15px;
+    }
+
+    .gradeingressos {
+        grid-template-columns: 1fr;
+    }
+
+    .ingresso {
+        display: grid;
+        grid-template-columns: 55px 1fr;
+        column-gap: 10px;
+        text-align: left;
+        align-items: center;
+    }
+
+    .iconeingresso {
+        grid-row: 1 / span 4;
+    }
+
+    .ingresso h3 {
+        margin: 0 0 4px;
+    }
+
+    .ingresso p {
+        min-height: 0;
+        margin-bottom: 5px;
+    }
+
+    .preco {
+        margin: 0 0 8px;
+    }
+
+    .quantidade {
+        grid-column: 2;
+    }
+
+    .linhacampos {
+        grid-template-columns: 1fr;
+    }
+
+    .instrucao {
+        margin-left: 0;
+    }
+
+    .tituloetapa {
+        font-size: 16px;
+    }
+
+    .rodape {
+        grid-template-columns: 1fr;
+    }
+}
